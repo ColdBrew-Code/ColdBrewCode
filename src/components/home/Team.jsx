@@ -4,13 +4,15 @@ import geoffreyHeadshot from "../../assets/headshot_geoffrey_wortham.webp";
 import nyxHeadshot from "../../assets/headshot_nyx_strong.webp";
 import minaHeadshot from "../../assets/headshot_mina_conyers.webp";
 import scarlettHeadshot from "../../assets/headshot_scarlett_conyers.webp";
+import diegoHeadshot from "../../assets/headshot_diego_haro.webp";
 
 const teamMembers = [
     { name: "Shanna Graves", role: "Full Stack Developer", bio: "Shanna is a versatile full stack developer with a creative eye for web design. Their adaptive approach means every software solution is tailor-made to fill a need.", portfolio: "https://gravessoftware.dev", image: shannaHeadshot},
     { name: "Geoffrey Wortham", role: "Frontend Developer", bio: "Geoffrey is a frontend specialist who thrives on pushing the limits of what interfaces can do. His drive to explore every corner of the craft means every project is not only beautiful but built to perform.", portfolio:"#", image: geoffreyHeadshot},
     { name: "Nyx Strong", role: "Backend Developer", bio: "Nyx is a backend developer who loves to solve complex problems with elegant code. Her skills shine through on every project, ensuring that every solution is functional, efficient, and built to last.", portfolio:"https://github.com/NyxErinys", image: nyxHeadshot},
     { name: "Mina Conyers", role: "Full Stack Developer", bio: "Mina is a full stack developer specializing in UI/UX and accessible design. She builds practical web applications, databases, and tools with a strong emphasis on usability, maintainability, and user experience. Her goal is to create software that not only works well but is intuitive and enjoyable to use.", portfolio:"https://minasaur.com/", image: minaHeadshot},
-    { name: "Scarlett Conyers", role: "Graphic Designer", bio: "Scarlett is a prolific graphic designer with a passion for creating visually stunning and impactful designs. She is dedicated to delivering creative solutions that resonate with audiences.", portfolio:"https://scarlettconyers.com/", image: scarlettHeadshot}
+    { name: "Scarlett Conyers", role: "Graphic Designer", bio: "Scarlett is a prolific graphic designer with a passion for creating visually stunning and impactful designs. She is dedicated to delivering creative solutions that resonate with audiences.", portfolio:"https://scarlettconyers.com/", image: scarlettHeadshot},
+    { name: "Diego Haro", role: "Backend Developer", bio: "Diego is a developer who enjoys building reliable, well-structured software. With a focus on clean code and thoughtful problem solving, Diego brings dedication and a collaborative spirit to every project.", portfolio:"#", image: diegoHeadshot}
 
 ];
 
