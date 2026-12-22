@@ -12,7 +12,7 @@ const teamMembers = [
     { name: "Nyx Strong", role: "Backend Developer", bio: "Nyx is a backend developer who loves to solve complex problems with elegant code. Her skills shine through on every project, ensuring that every solution is functional, efficient, and built to last.", portfolio:"https://github.com/NyxErinys", image: nyxHeadshot},
     { name: "Mina Conyers", role: "Full Stack Developer", bio: "Mina is a full stack developer specializing in UI/UX and accessible design. She builds practical web applications, databases, and tools with a strong emphasis on usability, maintainability, and user experience. Her goal is to create software that not only works well but is intuitive and enjoyable to use.", portfolio:"https://minasaur.com/", image: minaHeadshot},
     { name: "Scarlett Conyers", role: "Graphic Designer", bio: "Scarlett is a prolific graphic designer with a passion for creating visually stunning and impactful designs. She is dedicated to delivering creative solutions that resonate with audiences.", portfolio:"https://scarlettconyers.com/", image: scarlettHeadshot},
-    { name: "Diego Haro", role: "Backend Developer", bio: "Diego is a developer who enjoys building reliable, well-structured software. With a focus on clean code and thoughtful problem solving, Diego brings dedication and a collaborative spirit to every project.", portfolio:"#", image: diegoHeadshot}
+    { name: "Diego Haro", role: "Backend Developer", bio: "Diego is a developer who enjoys building reliable, well-structured software. With a focus on clean code and thoughtful problem solving, Diego brings dedication and a collaborative spirit to every project.", portfolio:"https://www.linkedin.com/in/diego-haro-428aa0353/", image: diegoHeadshot}
 
 ];
 
